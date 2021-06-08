@@ -2,3 +2,6 @@
 
 Bienvenido a la wiki del proyecto
 
+### Instalación
+
+[Instalación](instalacion)
